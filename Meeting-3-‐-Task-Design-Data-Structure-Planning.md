@@ -47,13 +47,13 @@ type VFE = {
 	photospere: photoshpere []
 };
 
-// object within VFE
+// object within VFE - you are here, hotspots, user navigation
 type navMap = {
 	src: string,
 	hotspot: hotSpot2d [],
 };
 
-// 360 image
+// object within VFE - 360 image
 type photosphere = {
 	id: string,
 	src: string,
@@ -61,39 +61,41 @@ type photosphere = {
 	backgroundAudio: string,
 };
 
-// hotspot union data type
+// object within VFE - hotspot union data type
 type hotSpotData = img | audio | video | url | doc | photosphereLink;
 
-// image hotspot data - goes inside the hotspot
+// image hotspot data 
 type img = {
 	tag: "img",
 	src: string, 
 	hotspot: hotSpot2d [],
 }
 
-// image hotspot data - goes inside the hotspot
+// video hotspot data
 type video = {
 	tag: "video",
 	src: string, 
 }
 
-// image hotspot data - goes inside the hotspot
+// audio hotspot data 
 type audio = {
 	tag: "audio",
 	src: string, 
 }
 
-// image hotspot data - goes inside the hotspot
+// URL hotspot data 
 type URL = {
 	tag: "URL",
 	src: string, 
 }
 
+// doc hotspot data 
 type doc = {
 	tag: "doc"
 	content: string,
 };
 
+// photosphere hotspot data
 type photosphereLink = {
 	tag: "psLink",
 	photosphereId: string,
@@ -122,11 +124,13 @@ type hotSpot3d = {
 	- standardization: linter => prettier 
 		- enable through gitHub actions
 
-March 18 - 
-- deliverables/deadline for VFE simulation
-	- email Rick/doc
-- mid-project presentation
-June 7th - Final presentation
+March 18th:
+* deliverables/deadline for VFE simulation
+* email Rick/doc
+* mid-project presentation
+
+June 7th:
+* Final presentation
 
 TASK PRIORITY LIST:
 1) Data Structure (tandem)
