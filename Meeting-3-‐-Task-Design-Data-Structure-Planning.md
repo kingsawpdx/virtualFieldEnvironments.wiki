@@ -24,10 +24,10 @@
 [ ] react tutorial (discord)
 
 base popover component
-	- implement click
-	- implement after click = popover
+- implement click
+- implement after click = popover
 hover component 
-	- change the hover name without changing the file name
+- change the hover name without changing the file name
 
 Stylizing the photosphere components with MUI
 
