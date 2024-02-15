@@ -16,12 +16,12 @@
 			1) photospere
 			2) individual hotspots
 
-[x] photosphere view with 360 image
-[ ] NEXT:  need to handle multiple photospheres with one VFE
-[ ] hot spots
+- [x] photosphere view with 360 image
+- [ ] NEXT:  need to handle multiple photospheres with one VFE
+- [ ] hot spots
 	- popover
-[ ] homepage
-[ ] react tutorial (discord)
+- [ ] homepage
+- [ ] react tutorial (discord)
 
 base popover component
 - implement click
