@@ -26,6 +26,7 @@
 base popover component
 - implement click
 - implement after click = popover
+
 hover component 
 - change the hover name without changing the file name
 
