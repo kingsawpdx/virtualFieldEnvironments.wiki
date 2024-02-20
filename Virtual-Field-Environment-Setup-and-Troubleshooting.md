@@ -1,4 +1,4 @@
-1) Clone the repo into your local directory from within the project root directory:
+1) Clone the repo onto your local machine:
 ```
 git clone https://github.com/kingsawpdx/virtualFieldEnvironments.git
 ```
@@ -18,4 +18,4 @@ npm i
 ```
 npm run dev
 ```
-4) <kbd>o</kbd>+<kbd>return</kbd> to open in browser
+4) o + return to open in browser
