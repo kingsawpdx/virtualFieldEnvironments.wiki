@@ -18,4 +18,4 @@ npm i
 ```
 npm run dev
 ```
-4) o + return to open in browser
+4) <kbd>o</kbd>+<kbd>return</kbd> to open in browser
