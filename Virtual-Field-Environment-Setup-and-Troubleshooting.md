@@ -2,7 +2,7 @@
 ```
 git clone https://github.com/kingsawpdx/virtualFieldEnvironments.git
 ```
-2)  Install npm
+2)  Install npm dependencies
 ```
 npm install
 ```
