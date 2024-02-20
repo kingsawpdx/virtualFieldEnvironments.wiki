@@ -1,13 +1,8 @@
-1) Make a local directory.  Change  to new directory.
-```
-mkdir virtual_field_env
-cd virtual_field_env
-```
-2) Clone the repo into your local directory from within the project root directory:
+1) Clone the repo into your local directory from within the project root directory:
 ```
 git clone https://github.com/kingsawpdx/virtualFieldEnvironments.git
 ```
-3)  Install npm
+2)  Install npm
 ```
 npm install
 ```
@@ -19,8 +14,8 @@ nvm alias default v20.11.1
 npm install -g npm@latest
 npm i
 ```
-4) Run the project
+3) Run the project
 ```
 npm run dev
 ```
-5) o + return to open in browser
+4) o + return to open in browser
