@@ -1,4 +1,4 @@
-1) Clone the repo onto your local machine:
+1) Clone the repo onto your local machine from command line:
 ```
 git clone https://github.com/kingsawpdx/virtualFieldEnvironments.git
 ```
