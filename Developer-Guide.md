@@ -17,6 +17,9 @@ To view your local changes in a browser, run the command:
 npm run dev
 ```
 
+***
+
+
 ### Technical Project Information
 
 This project was created by a team at Portland State's Winter 2023/Spring 2024 for a computer science senior capstone project. 
