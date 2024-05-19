@@ -1,10 +1,20 @@
 ## Getting Started
 
+Nodejs is required to run commands for this project. The latest version can be found [here](https://nodejs.org/en)
+
 Below are the steps required in order to get started working on the project. 
 
-* Clone the repository to your machine using your preferred method.
-* Run the command: ` npm i ` in a terminal in the directory of the cloned project. 
-* To view your local changes in a browser, run the command: `npm run dev`
+* Clone the repository to your machine using your preferred method. Commonly done through:
+```
+git clone https://github.com/kingsawpdx/virtualFieldEnvironments.git
+```
+* Install npm dependencies
+```
+npm install
+```* To view your local changes in a browser, run the command: 
+```
+npm run dev
+```
 
 ### Technical Project Information
 
