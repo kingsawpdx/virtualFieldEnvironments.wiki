@@ -11,7 +11,8 @@ git clone https://github.com/kingsawpdx/virtualFieldEnvironments.git
 * Install npm dependencies
 ```
 npm install
-```* To view your local changes in a browser, run the command: 
+```
+* To view your local changes in a browser, run the command: 
 ```
 npm run dev
 ```
