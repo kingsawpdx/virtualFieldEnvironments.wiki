@@ -6,7 +6,7 @@ Below are the steps required in order to get started working on the project.
 * Run the command: ` npm i ` in a terminal in the directory of the cloned project. 
 * To view your local changes in a browser, run the command: `npm run dev`
 
-## Technical Project Information
+### Technical Project Information
 
 This project was created by a team at Portland State's Winter 2023/Spring 2024 for a computer science senior capstone project. 
 The project is a React application that was created utilizing TypeScript and built initially by Vite.
