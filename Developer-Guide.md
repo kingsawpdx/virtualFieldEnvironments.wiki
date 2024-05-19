@@ -17,6 +17,16 @@ To view your local changes in a browser, run the command:
 npm run dev
 ```
 
+Troubleshooting: If you have errors you may need to update node.js on your local machine
+```
+node -v
+nvm install --lts
+nvm alias default v20.11.1
+npm install -g npm@latest
+npm i
+```
+
+
 ***
 
 
