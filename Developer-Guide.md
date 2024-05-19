@@ -1,7 +1,8 @@
 ## Getting Started
 
 Nodejs is required to run commands for this project. The latest version can be found [here](https://nodejs.org/en)
-Below are the steps required in order to get started working on the project. 
+
+### Below are the steps required in order to get started working on the project. 
 
 Clone the repository to your machine using your preferred method. Commonly done through:
 ```
