@@ -14,6 +14,6 @@ To add a hotspot, first click in the photosphere where you want the hotspot to b
 Then add a tooltip and select what type of hotspot you want to add.
 
 Below are the types of hotspots and the required information needed to add them to the photosphere:
-* ###Image
+* #### Image
   - The Image hotspot type allows you to import images from your computer.
   - It also has support for 'nesting' image hotspots. This means that you can add clickable locations to the image that will take you to another image hotspot thats data is stored within it. 
